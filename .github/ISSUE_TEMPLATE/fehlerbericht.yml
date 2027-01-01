@@ -80,6 +80,14 @@ body:
       description: Was passiert stattdessen? Gib eine vorhandene Fehlermeldung möglichst vollständig an.
     validations:
       required: true
+  - type: upload
+    id: crashlog
+    attributes:
+      label: Crashlog / Diagnoseprotokoll
+      description: Optional. Füge bei einem Absturz das relevante Protokoll als LOG- oder TXT-Datei bei, bei Bedarf in einem ZIP-Archiv. Prüfe den Inhalt vor dem Hochladen und entferne vertrauliche Daten (z. B. Kennwörter, Token, private Pfade und Serveradressen). Keine vollständigen Datenbanken anhängen.
+    validations:
+      required: false
+      accept: ".log,.txt,.zip"
   - type: textarea
     id: anhaenge
     attributes:
