@@ -33,6 +33,22 @@ body:
     validations:
       required: true
   - type: input
+    id: database_schema
+    attributes:
+      label: Database Schema
+      description: The schema version is displayed in the application status bar. If unavailable, enter "Unknown".
+      placeholder: "For example: 079"
+    validations:
+      required: true
+  - type: input
+    id: catalog_version
+    attributes:
+      label: Master Data Catalog Version
+      description: Enter the version of the most recently installed master data catalog if known. Indicate if it was imported only partially; if unavailable, enter "Unknown".
+      placeholder: "For example: 3dppm.standard 1.0.0 (full / partial)"
+    validations:
+      required: true
+  - type: input
     id: bereich
     attributes:
       label: Affected Area
