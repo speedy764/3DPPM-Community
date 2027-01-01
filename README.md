@@ -9,6 +9,8 @@ Ziel von 3DPPM ist es, die Optimierung von 3D-Druckprozessen nachvollziehbar, re
 
 <img width="1800" height="2000" alt="Entwicklungskreislauf" src="https://github.com/user-attachments/assets/c43b1e9d-9711-4164-914c-9c2c23862807" />
 
+**[3DPPM in Aktion – vom ersten Testdruck zum fertigen Profil](docs/3DPPM_DEMO_DE.md)**
+
 ## Downloads und Versionshinweise
 
 [Fertige Versionen und Versionshinweise öffnen](https://github.com/speedy764/3DPPM-Community/releases)

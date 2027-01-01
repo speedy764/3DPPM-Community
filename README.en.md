@@ -9,6 +9,8 @@ The goal of 3DPPM is to make 3D printing optimization transparent, reproducible,
 
 <img width="1800" height="2000" alt="image" src="https://github.com/user-attachments/assets/a597db5b-cc69-46c0-ac61-da53ab7d6cac" />
 
+**[3DPPM in action – from your first test print to a proven profile](docs/3DPPM_DEMO_EN.md)**
+
 ## Downloads and Release Notes
 
 [Download public releases and view release notes](https://github.com/speedy764/3DPPM-Community/releases)
