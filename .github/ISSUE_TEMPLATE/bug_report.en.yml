@@ -80,6 +80,14 @@ body:
       description: What happens instead? Include the full error message whenever possible.
     validations:
       required: true
+  - type: upload
+    id: crashlog
+    attributes:
+      label: Crash Log / Diagnostic Log
+      description: Optional. If the application crashes, attach the relevant LOG or TXT file, or a ZIP archive if needed. Review the content before uploading and remove confidential information (e.g. passwords, tokens, private paths and server addresses). Do not attach complete databases.
+    validations:
+      required: false
+      accept: ".log,.txt,.zip"
   - type: textarea
     id: anhaenge
     attributes:
