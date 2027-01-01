@@ -33,6 +33,22 @@ body:
     validations:
       required: true
   - type: input
+    id: database_schema
+    attributes:
+      label: Datenbankschema
+      description: Die Schema-Version wird in der Statusleiste der Anwendung angezeigt. Falls nicht ermittelbar, bitte "Unbekannt" eintragen.
+      placeholder: "Zum Beispiel: 079"
+    validations:
+      required: true
+  - type: input
+    id: catalog_version
+    attributes:
+      label: Stammdatenkatalog-Version
+      description: Gib die Version des zuletzt installierten Stammdatenkatalogs an, sofern bekannt. Falls nur teilweise importiert, bitte vermerken; andernfalls bei fehlender Angabe "Unbekannt" eintragen.
+      placeholder: "Zum Beispiel: 3dppm.standard 1.0.0 (vollständig / teilweise)"
+    validations:
+      required: true
+  - type: input
     id: bereich
     attributes:
       label: Betroffener Bereich
